@@ -152,6 +152,6 @@ I'm a third-year B.E. student in **Artificial Intelligence & Data Science** with
 
 **Uttkarsh Hulke**
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/Uttkarshhulke
 
-LinkedIn: https://linkedin.com/in/yourprofile
+LinkedIn: www.linkedin.com/in/uttkarsh-hulke-578274324
